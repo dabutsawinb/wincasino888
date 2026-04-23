@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winsino888 – ไฮโลทายใจ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cinzel:wght@400;700&family=Sarabun:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Ambient particles -->
+    <div class="particles">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Corner ornaments -->
+    <div class="corner top-left"></div>
+    <div class="corner top-right"></div>
+    <div class="corner bottom-left"></div>
+    <div class="corner bottom-right"></div>
+
+    <div class="game-board">
+
+        <!-- Logo / Brand -->
+        <div class="brand">
+            <div class="brand-line"></div>
+            <div class="brand-name">WINSINO <span>888</span></div>
+            <div class="brand-line"></div>
+        </div>
+
+        <!-- Title -->
+        <h1>
+            <span class="dice-icon">🎲</span>
+            ไฮโลทายใจ
+            <span class="dice-icon">🎲</span>
+        </h1>
+        <p class="subtitle">กดปุ่มเพื่อทอยลูกเต๋า 3 ลูก &amp; ลุ้นโชค</p>
+
+        <!-- Divider -->
+        <div class="divider">
+            <span class="diamond">◆</span>
+        </div>
+
+        <!-- Dice -->
+        <div class="dice-container">
+            <div class="die-wrapper">
+                <div class="die" id="die1">?</div>
+            </div>
+            <div class="die-wrapper">
+                <div class="die" id="die2">?</div>
+            </div>
+            <div class="die-wrapper">
+                <div class="die" id="die3">?</div>
+            </div>
+        </div>
+
+        <!-- Roll Button -->
+        <button id="rollBtn">
+            <span class="btn-icon">🎲</span>
+            เขย่าลูกเต๋า!
+        </button>
+
+        <!-- Result -->
+        <div id="result-box" class="hidden">
+            <div class="result-inner">
+                <div class="result-total">
+                    <span class="label">แต้มรวม</span>
+                    <span class="score" id="totalScore">0</span>
+                </div>
+                <div class="result-divider">◆</div>
+                <h2 id="highLow">-</h2>
+            </div>
+        </div>
+
+        <!-- Footer brand -->
+        <div class="footer-brand">
+            <span class="diamond-sm">◆</span>
+            WINSINO888
+            <span class="diamond-sm">◆</span>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
